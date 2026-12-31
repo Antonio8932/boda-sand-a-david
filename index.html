@@ -515,20 +515,21 @@
                 }
             ]
         };
+// Galería de fotos reales de Sandra y David (202 fotos)
+        const totalFotos = 202;
+        const DEFAULT_PHOTOS = Array.from({ length: totalFotos }, (_, i) => {
+            const num = i + 1;
+            let categoria = "Fiesta";
+            if (num <= 50) categoria = "Ceremonia";
+            else if (num <= 100) categoria = "Retratos";
+            else if (num <= 150) categoria = "Preparativos";
 
-        // Galería de fotos de muestra
-        const DEFAULT_PHOTOS = [
-            { id: 1, category: "Preparativos", url: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" },
-            { id: 2, category: "Retratos", url: "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=85" },
-            { id: 3, category: "Ceremonia", url: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85" },
-            { id: 4, category: "Ceremonia", url: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=85" },
-            { id: 5, category: "Fiesta", url: "https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=900&q=85" },
-            { id: 6, category: "Retratos", url: "https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" },
-            { id: 7, category: "Preparativos", url: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85" },
-            { id: 8, category: "Fiesta", url: "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85" },
-            { id: 9, category: "Retratos", url: "https://images.unsplash.com/photo-1529634597503-139d3726fed5?auto=format&fit=crop&w=900&q=85" }
-        ];
-
+            return {
+                id: num,
+                category: categoria,
+                url: `./fotos/boda-${num}.jpg`
+            };
+        });
         let settings = JSON.parse(localStorage.getItem(STORAGE_KEY_SETTINGS)) || DEFAULT_SETTINGS;
         let photos = [...DEFAULT_PHOTOS];
         let favorites = JSON.parse(localStorage.getItem(STORAGE_KEY_FAVS)) || [];
