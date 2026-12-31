@@ -176,9 +176,9 @@
                 <span id="display-couple" class="font-serif italic font-normal text-silver">Sandra &amp; David</span>
             </h1>
             <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm tracking-[0.2em] uppercase text-muted mb-12 fade-in">
-                <span id="display-date">Diciembre 2026</span>
+                <span id="display-date">Octubre 2026</span>
                 <span class="w-1 h-1 rounded-full bg-champagne"></span>
-                <span id="display-location">Texcoco, Estado de México</span>
+                <span id="display-location">Buenavista, Estado de México</span>
             </div>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 fade-in">
@@ -238,22 +238,20 @@
             </div>
         </div>
 
-        <!-- Barra de filtros por categoría -->
-        <div class="flex items-center gap-2 sm:gap-3 overflow-x-auto pb-4 mb-10 no-scrollbar" id="filter-bar">
+        <!-- Instrucciones de la galería (sin categorías) -->
+        <div class="max-w-3xl mx-auto mb-6 text-center px-6 py-5 rounded-2xl border border-white/10 bg-charcoal/80 backdrop-blur-sm">
+            <p class="text-sm md:text-base text-silver leading-relaxed">
+                Esta es la sesión completa tomada durante su boda. Como realizamos varias tomas de cada momento para capturar el mejor ángulo, verán algunas fotos parecidas.
+            </p>
+            <p class="text-sm md:text-base text-champagne mt-2 leading-relaxed">
+                No necesitan guardar todas: denle al corazón <span class="text-silver font-medium">“Me encanta”</span> en sus favoritas y, en la parte de abajo, podrán descargar únicamente las que eligieron.
+            </p>
+        </div>
+
+        <!-- Barra simplificada: solo Todas y Favoritas -->
+        <div class="flex items-center justify-center gap-3 pb-4 mb-10" id="filter-bar">
             <button data-filter="todas" onclick="setFilter('todas')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-silver text-obsidian font-medium">
                 Todas
-            </button>
-            <button data-filter="Preparativos" onclick="setFilter('Preparativos')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-charcoal border border-white/10 text-muted hover:text-silver">
-                Preparativos
-            </button>
-            <button data-filter="Ceremonia" onclick="setFilter('Ceremonia')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-charcoal border border-white/10 text-muted hover:text-silver">
-                Ceremonia
-            </button>
-            <button data-filter="Fiesta" onclick="setFilter('Fiesta')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-charcoal border border-white/10 text-muted hover:text-silver">
-                Fiesta
-            </button>
-            <button data-filter="Retratos" onclick="setFilter('Retratos')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-charcoal border border-white/10 text-muted hover:text-silver">
-                Retratos
             </button>
             <button data-filter="favoritas" onclick="setFilter('favoritas')" class="filter-btn shrink-0 px-5 py-2.5 rounded-full text-xs tracking-[0.12em] uppercase transition-all bg-charcoal border border-champagne/30 text-champagne hover:bg-champagne/10 flex items-center gap-2">
                 <i data-lucide="heart" class="w-3.5 h-3.5 fill-current"></i>
@@ -479,8 +477,8 @@
 
         const DEFAULT_SETTINGS = {
             couple: "Sandra & David",
-            date: "Diciembre 2026",
-            location: "Texcoco, Estado de México",
+            date: "10 de Octubre 2026",
+            location: "Buenavista, Estado de México",
             heroImage: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1920&q=85",
             videos: [
                 {
@@ -490,8 +488,8 @@
                     duration: "48 min",
                     size: "4.2 GB",
                     quality: "4K",
-                    thumbnail: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=80",
-                    url: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+                    thumbnail: "https://drive.google.com/file/d/1WoRtlIFa2Ws4aCDkNcPBBqjlKDQKJmJ1/view?usp=sharing",
+                    url: ""
                 },
                 {
                     id: "resumen-boda",
@@ -501,7 +499,7 @@
                     size: "1.4 GB",
                     quality: "4K",
                     thumbnail: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1000&q=80",
-                    url: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+                    url: "https://drive.google.com/file/d/1b4IFSLLRIlm-xVI_MiGitrCGhgW5Poof/view?usp=share_link"
                 },
                 {
                     id: "highlight",
@@ -511,7 +509,7 @@
                     size: "480 MB",
                     quality: "4K",
                     thumbnail: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80",
-                    url: "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+                    url: "https://drive.google.com/file/d/1Mmr9_Qenn1ogxrigeprqG8_OZrVww5g9/view?usp=share_link"
                 }
             ]
         };
